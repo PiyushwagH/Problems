@@ -15,7 +15,7 @@ class Solution {
 
         for(int i=index;i<n;i++){
             nums[i]=0;
-            count--;
+            
         }
     }
 }
